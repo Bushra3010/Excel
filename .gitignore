@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Admin panel data (enquiries contain personal details; uploads are user images)
+/storage/

@@ -1,0 +1,26 @@
+{
+  "name": "Excel Admission",
+  "tagline": "Find the college that fits your goals",
+  "description": "Explore colleges by course, budget and city. Independent admissions guidance for Engineering, MBA and Law in Bengaluru, Delhi NCR, Pune, Mumbai and Uttarakhand.",
+  "whatsappNumber": "919380321263",
+  "whatsappMessage": "Hi, I'd like help exploring college options.",
+  "phoneDisplay": "+91 93803 21263",
+  "phoneTel": "+919380321263",
+  "email": "bestcollegechoices1@gmail.com",
+  "hours": "Mon–Sat, 9am–7pm IST",
+  "heroWords": [
+    "goals",
+    "budget",
+    "city",
+    "rank",
+    "future"
+  ],
+  "tickerItems": [
+    "2027 Admissions open · Engineering, MBA & Law",
+    "Compare 81+ verified programmes with transparent tuition ranges",
+    "JEE, COMEDK, CAT & CLAT routes explained",
+    "Your first counselling conversation is free",
+    "We never promise a seat — admission decisions stay with institutions"
+  ],
+  "footerNote": "College information may change. Listed fees reflect previous-cycle (2026) benchmarks; confirm current 2027 fees, eligibility, deadlines and admission requirements with the institution before applying or paying."
+}

@@ -1,0 +1,755 @@
+{
+  "name": "Best College Choices",
+  "tagline": "Ready to start?",
+  "canonical_domain": "https://bestcollegechoices.com",
+  "source_url": "https://best-collage-choices.rayanshs372.workers.dev/en",
+  "languages": [
+    {
+      "code": "en",
+      "label": "English"
+    },
+    {
+      "code": "hi",
+      "label": "हिन्दी (Hindi)"
+    },
+    {
+      "code": "mr",
+      "label": "मराठी (Marathi)"
+    },
+    {
+      "code": "as",
+      "label": "অসমীয়া (Assamese)"
+    },
+    {
+      "code": "bn",
+      "label": "বাংলা (Bengali)"
+    }
+  ],
+  "language_picker": {
+    "heading": "Choose your language",
+    "buttons": [
+      "English Suggested",
+      "हिन्दी Hindi",
+      "मराठी Marathi",
+      "অসমীয়া Assamese",
+      "বাংলা Bengali"
+    ],
+    "note": "You can change it any time from the top of the page."
+  },
+  "contact": {
+    "email": "bestcollegechoices1@gmail.com",
+    "phone_display": "+91 93803 21263",
+    "phone_tel": "+919380321263",
+    "whatsapp_number": "919380321263",
+    "whatsapp_link": "https://wa.me/919380321263?text=Hi%2C%20I'd%20like%20help%20exploring%20college%20options.",
+    "whatsapp_default_message": "Hi, I'd like help exploring college options.",
+    "hours": "Mon–Sat, 9am–7pm IST",
+    "hours_structured": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "opens": "09:00",
+      "closes": "19:00"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "IN"
+    },
+    "address_note": "No street address is published anywhere on the site; only addressCountry \"IN\" in structured data."
+  },
+  "social_links": [],
+  "social_links_note": "No social media profile links (Instagram, Facebook, LinkedIn, X, YouTube) appear on the English site or in its structured data. WhatsApp is the only messaging channel.",
+  "header": {
+    "logo": "/icon.svg",
+    "logo_text": "Best College Choices",
+    "main_nav": [
+      {
+        "label": "Explore Colleges",
+        "href": "/en/colleges"
+      },
+      {
+        "label": "Locations",
+        "type": "dropdown",
+        "children": [
+          {
+            "label": "Bengaluru",
+            "href": "/en/colleges-in-bangalore"
+          },
+          {
+            "label": "Delhi NCR",
+            "href": "/en/colleges-in-delhi-ncr"
+          },
+          {
+            "label": "Uttarakhand",
+            "href": "/en/colleges-in-uttarakhand"
+          }
+        ]
+      },
+      {
+        "label": "Admissions",
+        "href": "/en/admissions"
+      },
+      {
+        "label": "Fees Guide",
+        "href": "/en/college-fees-guide"
+      },
+      {
+        "label": "Compare",
+        "href": "/en/compare-colleges"
+      }
+    ],
+    "main_nav_raw_links": [
+      {
+        "label": "Explore Colleges",
+        "href": "/en/colleges"
+      },
+      {
+        "label": "Bengaluru",
+        "href": "/en/colleges-in-bangalore"
+      },
+      {
+        "label": "Delhi NCR",
+        "href": "/en/colleges-in-delhi-ncr"
+      },
+      {
+        "label": "Uttarakhand",
+        "href": "/en/colleges-in-uttarakhand"
+      },
+      {
+        "label": "Admissions",
+        "href": "/en/admissions"
+      },
+      {
+        "label": "Fees Guide",
+        "href": "/en/college-fees-guide"
+      },
+      {
+        "label": "Compare",
+        "href": "/en/compare-colleges"
+      }
+    ],
+    "ctas": [
+      {
+        "label": "WhatsApp Enquiry",
+        "href": "https://wa.me/919380321263?text=Hi%2C%20I'd%20like%20help%20exploring%20college%20options."
+      },
+      {
+        "label": "Get Guidance",
+        "href": "/en/guidance"
+      }
+    ],
+    "mobile_menu": [
+      {
+        "label": "Explore Colleges",
+        "href": "/en/colleges"
+      },
+      {
+        "label": "Admissions",
+        "href": "/en/admissions"
+      },
+      {
+        "label": "Fees Guide",
+        "href": "/en/college-fees-guide"
+      },
+      {
+        "label": "Compare",
+        "href": "/en/compare-colleges"
+      },
+      {
+        "label": "Bengaluru",
+        "href": "/en/colleges-in-bangalore"
+      },
+      {
+        "label": "Delhi NCR",
+        "href": "/en/colleges-in-delhi-ncr"
+      },
+      {
+        "label": "Uttarakhand",
+        "href": "/en/colleges-in-uttarakhand"
+      },
+      {
+        "label": "Get Guidance",
+        "href": "/en/guidance"
+      },
+      {
+        "label": "WhatsApp Enquiry",
+        "href": "https://wa.me/919380321263?text=Hi%2C%20I'd%20like%20help%20exploring%20college%20options."
+      }
+    ]
+  },
+  "mobile_bottom_nav": [
+    {
+      "label": "Home",
+      "href": "/en"
+    },
+    {
+      "label": "Explore",
+      "href": "/en/colleges"
+    },
+    {
+      "label": "Admissions",
+      "href": "/en/admissions"
+    },
+    {
+      "label": "Guidance",
+      "href": "/en/guidance"
+    }
+  ],
+  "footer": {
+    "cta_heading": "Ready to start?",
+    "cta": {
+      "label": "Request guidance",
+      "href": "/en/guidance"
+    },
+    "blurb": "Ready to start?",
+    "contact_links": [
+      {
+        "label": "bestcollegechoices1@gmail.com",
+        "href": "mailto:bestcollegechoices1@gmail.com"
+      },
+      {
+        "label": "+91 93803 21263",
+        "href": "tel:+919380321263"
+      },
+      {
+        "label": "WhatsApp support",
+        "href": "https://wa.me/919380321263?text=Hi%2C%20I'd%20like%20help%20exploring%20college%20options."
+      }
+    ],
+    "columns": [
+      {
+        "heading": "Explore",
+        "links": [
+          {
+            "label": "All colleges",
+            "href": "/en/colleges"
+          },
+          {
+            "label": "Engineering colleges",
+            "href": "/en/engineering-colleges"
+          },
+          {
+            "label": "Engineering in Bengaluru",
+            "href": "/en/engineering-colleges-in-bangalore"
+          },
+          {
+            "label": "BBA, MBA & PGDM colleges",
+            "href": "/en/mba-colleges"
+          },
+          {
+            "label": "Law colleges & NLUs",
+            "href": "/en/law-colleges"
+          },
+          {
+            "label": "Compare colleges",
+            "href": "/en/compare-colleges"
+          }
+        ]
+      },
+      {
+        "heading": "Locations",
+        "links": [
+          {
+            "label": "Bengaluru",
+            "href": "/en/colleges-in-bangalore"
+          },
+          {
+            "label": "Delhi NCR",
+            "href": "/en/colleges-in-delhi-ncr"
+          },
+          {
+            "label": "Uttarakhand",
+            "href": "/en/colleges-in-uttarakhand"
+          }
+        ]
+      },
+      {
+        "heading": "Guidance",
+        "links": [
+          {
+            "label": "Get guidance",
+            "href": "/en/guidance"
+          },
+          {
+            "label": "Admissions guide",
+            "href": "/en/admissions"
+          },
+          {
+            "label": "Score & cutoff guide",
+            "href": "/en/admissions/score-guide"
+          },
+          {
+            "label": "How counselling works",
+            "href": "/en/admissions/process"
+          },
+          {
+            "label": "Student & parent stories",
+            "href": "/en/admissions/stories"
+          },
+          {
+            "label": "College fees guide",
+            "href": "/en/college-fees-guide"
+          },
+          {
+            "label": "How we help",
+            "href": "/en#how-we-help"
+          },
+          {
+            "label": "FAQs",
+            "href": "/en#faq"
+          }
+        ]
+      },
+      {
+        "heading": "Information & disclosures",
+        "links": [
+          {
+            "label": "About & methodology",
+            "href": "/en/about"
+          },
+          {
+            "label": "Privacy notice",
+            "href": "/en/privacy"
+          },
+          {
+            "label": "Terms of use",
+            "href": "/en/terms"
+          },
+          {
+            "label": "Commercial relationships & sponsored policy",
+            "href": "/en/disclosures"
+          }
+        ]
+      }
+    ],
+    "disclaimer": "College information may change. Listed fees reflect previous-cycle (2026) benchmarks; confirm current 2027 fees, eligibility, deadlines and admission requirements with the institution before applying or paying.",
+    "copyright": "© 2026 Best College Choices"
+  },
+  "stats": {
+    "programmes_listed": 81,
+    "by_stream": {
+      "btech": 45,
+      "mba": 16,
+      "law": 20
+    },
+    "home_simple_by_design": {
+      "Regions covered": "3",
+      "Course streams": "5",
+      "Steps to enquire": "2",
+      "For your first conversation": "₹0"
+    },
+    "home_claims": [
+      "81+ verified programmes",
+      "Free first counselling discussion",
+      "₹0 for your first counselling conversation"
+    ]
+  },
+  "disclaimers": [
+    "College information may change. Listed fees reflect previous-cycle (2026) benchmarks; confirm current 2027 fees, eligibility, deadlines and admission requirements with the institution before applying or paying.",
+    "Guidance does not guarantee admission. Eligibility, selection and admission decisions are made by the respective institutions.",
+    "Contact details are collected in the next step. Guidance does not guarantee admission.",
+    "Excludes accommodation and living expenses. Choose “Not sure yet” if you need help estimating.",
+    "Never share passwords, OTPs or payment details with anyone claiming to represent us.",
+    "Unless a profile is marked “Sponsored” or a relationship is disclosed, we have no commercial arrangement with that institution."
+  ],
+  "brand_assets": {
+    "icon": "/icon.svg",
+    "og_image": "/brand/bcc-dp-light-1024.png",
+    "manifest": "/manifest.webmanifest",
+    "theme_color": "#411538"
+  },
+  "seo_defaults": {
+    "keywords": "Best College Choices,college admissions India,B.Tech colleges,MBA PGDM colleges,Law colleges NLU,engineering colleges Bengaluru,JEE COMEDK CAT CLAT guidance",
+    "og_title": "Best College Choices: find a college that fits your goals",
+    "og_description": "Explore colleges by course, budget and city. Independent admissions guidance for students and parents in Bengaluru, Delhi NCR and Uttarakhand."
+  },
+  "organization_json_ld": {
+    "@type": "EducationalOrganization",
+    "@id": "https://bestcollegechoices.com/#organization",
+    "name": "Best College Choices",
+    "alternateName": [
+      "Best College Choices India",
+      "bestcollegechoices.com"
+    ],
+    "url": "https://bestcollegechoices.com",
+    "disambiguatingDescription": "Independent Indian college admissions advisory helping students and families compare B.Tech, BBA, MBA/PGDM, and Law programmes across Bengaluru, Delhi NCR, Pune, Mumbai, and Uttarakhand (unaffiliated with US-based BestColleges.com).",
+    "logo": {
+      "@type": "ImageObject",
+      "@id": "https://bestcollegechoices.com/#logo",
+      "url": "https://bestcollegechoices.com/brand/bcc-dp-light-1024.png",
+      "width": 1024,
+      "height": 1024
+    },
+    "image": {
+      "@id": "https://bestcollegechoices.com/#logo"
+    },
+    "description": "Independent college admissions guidance for students and families across India, covering Engineering (B.Tech), Management (BBA, MBA/PGDM), Law (BA LLB/BBA LLB/LLB), Computer Applications (BCA/MCA), and Commerce.",
+    "email": "bestcollegechoices1@gmail.com",
+    "telephone": "+91 93803 21263",
+    "publishingPrinciples": "https://bestcollegechoices.com/en/disclosures",
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "IN"
+    },
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+91 93803 21263",
+      "email": "bestcollegechoices1@gmail.com",
+      "contactType": "admissions guidance",
+      "areaServed": "IN",
+      "availableLanguage": [
+        "English",
+        "Hindi",
+        "Marathi",
+        "Assamese",
+        "Bengali"
+      ],
+      "hoursAvailable": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday"
+        ],
+        "opens": "09:00",
+        "closes": "19:00"
+      }
+    },
+    "areaServed": {
+      "@type": "Country",
+      "name": "India"
+    },
+    "knowsAbout": [
+      "Indian Higher Education Admissions",
+      "B.Tech Engineering Admissions",
+      "BBA, MBA and PGDM Admissions",
+      "Law and NLU Admissions",
+      "JEE Main",
+      "COMEDK UGET",
+      "CAT",
+      "CLAT",
+      "AILET",
+      "CUET-UG"
+    ]
+  },
+  "lead_form": {
+    "note": "Two-step shortlist form used site-wide (home, guidance, compare, every college page). Submits via POST /api/leads (not exercised). Field labels, options and validation messages are below; step 2 is rendered client-side only.",
+    "strings": {
+      "title": "Start your college shortlist",
+      "subtitle": "Tell us what matters to you.",
+      "submit": "Request Shortlist Guidance",
+      "step": "Step {n} of 2",
+      "step2Title": "Where should we send your guidance?",
+      "step2Subtitle": "We use these details only to respond to your enquiry.",
+      "courseLabel": "What would you like to study?",
+      "coursePlaceholder": "Choose a course",
+      "cityLabel": "Preferred study location",
+      "budgetLabel": "Approximate annual tuition budget",
+      "budgetPlaceholder": "Select budget range",
+      "budgetHelp": "Excludes accommodation and living expenses. Choose “Not sure yet” if you need help estimating.",
+      "continue": "Continue",
+      "step1Note": "Contact details are collected in the next step. Guidance does not guarantee admission.",
+      "edit": "Edit",
+      "nameLabel": "Your name",
+      "namePlaceholder": "e.g. Priya Sharma",
+      "phoneLabel": "Mobile number",
+      "phonePlaceholder": "10-digit mobile",
+      "roleLabel": "I am a",
+      "stageLabel": "Academic stage",
+      "optional": "(optional)",
+      "select": "Select",
+      "timeLabel": "Best time to call",
+      "anyTime": "Any time",
+      "nextLabel": "What would help most?",
+      "interestedIn": "I'm interested in {college}",
+      "comparing": "I'm already comparing specific colleges",
+      "consentBefore": "I agree to be contacted by Best College Choices about this enquiry by phone or WhatsApp. I have read the",
+      "privacyLink": "Privacy Notice",
+      "consentAfter": ".",
+      "marketing": "Optional: send me occasional admission updates on WhatsApp. I can reply STOP at any time.",
+      "sending": "Sending…",
+      "footNote": "Guidance does not guarantee admission. Eligibility, selection and admission decisions are made by the respective institutions.",
+      "errCourse": "Choose the course you'd like to study.",
+      "errCity": "Choose a location, or “Open to options”.",
+      "errBudget": "Choose a budget range, or “Not sure yet”.",
+      "errName": "Enter your full name.",
+      "errPhone": "Enter a 10-digit Indian mobile number, e.g. 98765 43210.",
+      "errConsent": "Tick this box so we can contact you about your enquiry.",
+      "errGeneric": "Something went wrong. Please try again.",
+      "doneTitle": "Thank you, {name}. We have your enquiry.",
+      "doneBefore": "A counsellor will contact you on",
+      "doneAfter": "during service hours",
+      "preferences": "Your preferences:",
+      "continueWhatsApp": "Continue on WhatsApp",
+      "whatsappAfterSubmit": "Hi, I just submitted an enquiry on the website. Preferences: {summary}.",
+      "doneNote": "Guidance does not guarantee admission. You can ask us to stop contacting you at any time."
+    },
+    "options": {
+      "course": {
+        "engineering": "Engineering & Technology",
+        "management": "BBA, MBA & PGDM (Management)",
+        "law": "Law (BA LLB / BBA LLB / LLB)",
+        "computer-applications": "Computer Applications",
+        "commerce": "Commerce",
+        "not-decided": "Not decided yet"
+      },
+      "city": {
+        "bengaluru": "Bengaluru",
+        "delhi-ncr": "Delhi NCR",
+        "uttarakhand": "Uttarakhand",
+        "open": "Open to other locations"
+      },
+      "cityOpenShort": "Open to options",
+      "budget": {
+        "under-2l": "Under ₹2 lakh / year",
+        "2l-4l": "₹2–4 lakh / year",
+        "4l-8l": "₹4–8 lakh / year",
+        "above-8l": "Above ₹8 lakh / year",
+        "not-sure": "Not sure yet"
+      },
+      "stage": {
+        "class-12-appearing": "In Class 12 (appearing)",
+        "class-12-passed": "Completed Class 12",
+        "graduate": "Graduate (looking for PG)",
+        "working": "Working professional"
+      },
+      "role": {
+        "student": "Student",
+        "parent": "Parent / guardian"
+      },
+      "time": {
+        "morning": "Morning (9am–12pm)",
+        "afternoon": "Afternoon (12–4pm)",
+        "evening": "Evening (4–7pm)"
+      },
+      "next": {
+        "counsellor": "Talk to a counsellor",
+        "information": "Just send me information"
+      }
+    }
+  },
+  "ui_strings_en": {
+    "common": {
+      "skip": "Skip to content",
+      "home": "Home",
+      "hours": "Mon–Sat, 9am–7pm IST",
+      "faqTitle": "Frequently asked questions",
+      "requestGuidance": "Request guidance",
+      "chatWhatsApp": "Chat on WhatsApp",
+      "whatsappEnquiry": "WhatsApp Enquiry",
+      "whatsappDefault": "Hi, I'd like help exploring college options.",
+      "getGuidance": "Get Guidance",
+      "exploreColleges": "Explore colleges",
+      "sponsored": "Sponsored",
+      "counsellorTip": "Counsellor tip:",
+      "route": "Route",
+      "language": "Language",
+      "perYear": "/ year",
+      "notVerified": "Not yet verified"
+    },
+    "header": {
+      "strap": "Independent, transparent admissions guidance",
+      "strapMore": ", with no unverified claims or false guarantees",
+      "homeLabel": "Best College Choices, home",
+      "explore": "Explore Colleges",
+      "locations": "Locations",
+      "howWeHelp": "How We Help",
+      "feesGuide": "Fees Guide",
+      "compare": "Compare",
+      "openMenu": "Open menu",
+      "closeMenu": "Close menu"
+    },
+    "picker": {
+      "title": "Choose your language",
+      "subtitle": "You can change it any time from the top of the page.",
+      "suggested": "Suggested"
+    },
+    "options": {
+      "course": {
+        "engineering": "Engineering & Technology",
+        "management": "BBA, MBA & PGDM (Management)",
+        "law": "Law (BA LLB / BBA LLB / LLB)",
+        "computer-applications": "Computer Applications",
+        "commerce": "Commerce",
+        "not-decided": "Not decided yet"
+      },
+      "city": {
+        "bengaluru": "Bengaluru",
+        "delhi-ncr": "Delhi NCR",
+        "uttarakhand": "Uttarakhand",
+        "open": "Open to other locations"
+      },
+      "cityOpenShort": "Open to options",
+      "budget": {
+        "under-2l": "Under ₹2 lakh / year",
+        "2l-4l": "₹2–4 lakh / year",
+        "4l-8l": "₹4–8 lakh / year",
+        "above-8l": "Above ₹8 lakh / year",
+        "not-sure": "Not sure yet"
+      },
+      "stage": {
+        "class-12-appearing": "In Class 12 (appearing)",
+        "class-12-passed": "Completed Class 12",
+        "graduate": "Graduate (looking for PG)",
+        "working": "Working professional"
+      },
+      "role": {
+        "student": "Student",
+        "parent": "Parent / guardian"
+      },
+      "time": {
+        "morning": "Morning (9am–12pm)",
+        "afternoon": "Afternoon (12–4pm)",
+        "evening": "Evening (4–7pm)"
+      },
+      "next": {
+        "counsellor": "Talk to a counsellor",
+        "information": "Just send me information"
+      }
+    },
+    "form": {
+      "title": "Start your college shortlist",
+      "subtitle": "Tell us what matters to you.",
+      "submit": "Request Shortlist Guidance",
+      "step": "Step {n} of 2",
+      "step2Title": "Where should we send your guidance?",
+      "step2Subtitle": "We use these details only to respond to your enquiry.",
+      "courseLabel": "What would you like to study?",
+      "coursePlaceholder": "Choose a course",
+      "cityLabel": "Preferred study location",
+      "budgetLabel": "Approximate annual tuition budget",
+      "budgetPlaceholder": "Select budget range",
+      "budgetHelp": "Excludes accommodation and living expenses. Choose “Not sure yet” if you need help estimating.",
+      "continue": "Continue",
+      "step1Note": "Contact details are collected in the next step. Guidance does not guarantee admission.",
+      "edit": "Edit",
+      "nameLabel": "Your name",
+      "namePlaceholder": "e.g. Priya Sharma",
+      "phoneLabel": "Mobile number",
+      "phonePlaceholder": "10-digit mobile",
+      "roleLabel": "I am a",
+      "stageLabel": "Academic stage",
+      "optional": "(optional)",
+      "select": "Select",
+      "timeLabel": "Best time to call",
+      "anyTime": "Any time",
+      "nextLabel": "What would help most?",
+      "interestedIn": "I'm interested in {college}",
+      "comparing": "I'm already comparing specific colleges",
+      "consentBefore": "I agree to be contacted by Best College Choices about this enquiry by phone or WhatsApp. I have read the",
+      "privacyLink": "Privacy Notice",
+      "consentAfter": ".",
+      "marketing": "Optional: send me occasional admission updates on WhatsApp. I can reply STOP at any time.",
+      "sending": "Sending…",
+      "footNote": "Guidance does not guarantee admission. Eligibility, selection and admission decisions are made by the respective institutions.",
+      "errCourse": "Choose the course you'd like to study.",
+      "errCity": "Choose a location, or “Open to options”.",
+      "errBudget": "Choose a budget range, or “Not sure yet”.",
+      "errName": "Enter your full name.",
+      "errPhone": "Enter a 10-digit Indian mobile number, e.g. 98765 43210.",
+      "errConsent": "Tick this box so we can contact you about your enquiry.",
+      "errGeneric": "Something went wrong. Please try again.",
+      "doneTitle": "Thank you, {name}. We have your enquiry.",
+      "doneBefore": "A counsellor will contact you on",
+      "doneAfter": "during service hours",
+      "preferences": "Your preferences:",
+      "continueWhatsApp": "Continue on WhatsApp",
+      "whatsappAfterSubmit": "Hi, I just submitted an enquiry on the website. Preferences: {summary}.",
+      "doneNote": "Guidance does not guarantee admission. You can ask us to stop contacting you at any time."
+    },
+    "card": {
+      "campusView": "Campus view, {name}",
+      "keyProgrammes": "Key programmes",
+      "publishedTuition": "Published tuition",
+      "admissionRoute": "Admission route",
+      "reviewed": "Information reviewed: {date}",
+      "viewDetails": "View college details",
+      "ask": "Ask about this college"
+    },
+    "directory": {
+      "metaTitle": "Explore colleges by course, location and budget",
+      "metaDescription": "Search college profiles in Bengaluru, Delhi NCR and Uttarakhand. Filter by course, location and annual tuition.",
+      "h1": "Explore colleges around your priorities",
+      "intro": "Filter by course, city and budget, then compare what matters.",
+      "loading": "Loading colleges…",
+      "filters": "Filters",
+      "searchLabel": "Search colleges",
+      "searchPlaceholder": "Search by college, programme or area…",
+      "course": "Course",
+      "location": "Location",
+      "tuition": "Annual tuition",
+      "allCourses": "All courses",
+      "allLocations": "All locations",
+      "anyBudget": "Any budget",
+      "showing": "Showing {n} college profiles",
+      "showingOne": "Showing 1 college profile",
+      "clear": "Clear all filters",
+      "emptyTitle": "No profiles match these filters yet",
+      "emptyText": "Try widening your budget or location, or ask a counsellor, who can look beyond the profiles listed here.",
+      "askCounsellor": "Ask a counsellor",
+      "bannerTitle": "Can’t decide what belongs on your shortlist?",
+      "bannerText": "Share your priorities and get help understanding which options to explore: eligibility, actual fee breakdowns and the questions worth asking.",
+      "bannerCta": "Discuss my options"
+    },
+    "compare": {
+      "metaTitle": "Compare colleges side by side",
+      "metaDescription": "Compare up to three colleges on programmes, published tuition, admission routes and location, and know which questions to ask.",
+      "crumb": "Compare colleges",
+      "h1": "Compare colleges side by side",
+      "intro": "Pick up to three. See fees, routes and location together.",
+      "loading": "Loading comparison…",
+      "add": "Add a college ({n}/{max})",
+      "choose": "Choose a college…",
+      "clear": "Clear comparison",
+      "empty": "Choose colleges above to see them side by side.",
+      "college": "College",
+      "remove": "Remove {name}",
+      "rowLocation": "Location",
+      "rowType": "Institution type",
+      "rowProgrammes": "Programmes",
+      "rowTuition": "Published tuition",
+      "rowRoutes": "Admission routes",
+      "rowHighlights": "Highlights",
+      "rowReviewed": "Information reviewed",
+      "placementTitle": "How to compare placement information",
+      "placementIntro": "Placement figures are easy to present selectively. Ask these questions before relying on them.",
+      "placement": [
+        {
+          "t": "Median vs. average",
+          "d": "An average can be pulled up by a few high offers. A median shows what the middle student received."
+        },
+        {
+          "t": "Who was counted",
+          "d": "Ask how many students were eligible, how many opted in, and how many were placed."
+        },
+        {
+          "t": "Which year and programme",
+          "d": "Check the reporting year and whether the figure is for your programme or the whole institution."
+        },
+        {
+          "t": "Highest package",
+          "d": "A single highest offer says little about typical outcomes. Treat it as an outlier."
+        }
+      ],
+      "helpTitle": "Get help comparing your shortlist",
+      "helpIntro": "Tell us which colleges you are considering. A counsellor can walk you through the differences that matter for your situation.",
+      "formTitle": "Get comparison guidance"
+    },
+    "notFound": {
+      "title": "We couldn’t find that page",
+      "text": "It may have moved. Explore colleges or ask a counsellor for help."
+    },
+    "guidance": {
+      "askAbout": "Ask about {college}"
+    }
+  }
+}

@@ -1,0 +1,876 @@
+{
+ "btech": {
+  "title": "B.Tech",
+  "listing": {
+   "head": [
+    "#",
+    "College",
+    "Campus / Location",
+    "City",
+    "Annual fee",
+    "Admission route"
+   ],
+   "rows": [
+    [
+     "1",
+     "KIET Group of Institutions",
+     "Ghaziabad, UP",
+     "Ghaziabad",
+     "₹1,90,000",
+     "JEE / Direct"
+    ],
+    [
+     "2",
+     "JSS Academy of Technical Education",
+     "Noida, UP",
+     "Noida",
+     "₹1,37,000",
+     "JEE / Direct"
+    ],
+    [
+     "3",
+     "Ajay Kumar Garg Engineering College",
+     "Ghaziabad, UP",
+     "Ghaziabad",
+     "₹1,42,000",
+     "JEE / Direct"
+    ],
+    [
+     "4",
+     "IMS Engineering College",
+     "Ghaziabad, UP",
+     "Ghaziabad",
+     "₹1,40,000",
+     "JEE / Direct"
+    ],
+    [
+     "5",
+     "ABES Engineering College",
+     "Ghaziabad, UP",
+     "Ghaziabad",
+     "₹1,70,000",
+     "JEE / Direct"
+    ],
+    [
+     "6",
+     "Lloyd Institute of Engineering & Technology",
+     "Greater Noida, UP",
+     "Greater Noida",
+     "₹1,50,000",
+     "Direct"
+    ],
+    [
+     "7",
+     "IIMT Group of Colleges",
+     "Greater Noida, UP",
+     "Greater Noida",
+     "₹1,35,000",
+     "Direct"
+    ],
+    [
+     "8",
+     "IILM University",
+     "Greater Noida, UP",
+     "Greater Noida",
+     "₹2,00,000",
+     "Direct"
+    ],
+    [
+     "9",
+     "GNIOT Group of Colleges",
+     "Greater Noida, UP",
+     "Greater Noida",
+     "₹1,75,000",
+     "Direct"
+    ],
+    [
+     "10",
+     "Mangalmay Group of Institutes",
+     "Greater Noida, UP",
+     "Greater Noida",
+     "₹1,29,000",
+     "Direct"
+    ],
+    [
+     "11",
+     "Accurate Group of Institutes",
+     "Greater Noida, UP",
+     "Greater Noida",
+     "₹1,40,000",
+     "Direct"
+    ],
+    [
+     "12",
+     "ITS Engineering College",
+     "Greater Noida, UP",
+     "Greater Noida",
+     "₹1,01,000",
+     "Direct"
+    ],
+    [
+     "13",
+     "KCC Institute of Technology & Management",
+     "Greater Noida, UP",
+     "Greater Noida",
+     "₹1,20,000",
+     "Direct"
+    ],
+    [
+     "14",
+     "Sharda University",
+     "Greater Noida, UP",
+     "Greater Noida",
+     "₹2,00,000",
+     "Direct"
+    ],
+    [
+     "15",
+     "Galgotias University",
+     "Greater Noida, UP",
+     "Greater Noida",
+     "₹1,90,000",
+     "Direct"
+    ],
+    [
+     "16",
+     "SGT University",
+     "Gurgaon, Haryana",
+     "Gurgaon",
+     "₹3,00,000",
+     "Direct"
+    ],
+    [
+     "17",
+     "RV College of Engineering",
+     "Bangalore, Karnataka",
+     "Bangalore",
+     "₹2,75,000",
+     "COMEDK / JEE"
+    ],
+    [
+     "18",
+     "MS Ramaiah Institute of Technology",
+     "Bangalore, Karnataka",
+     "Bangalore",
+     "₹2,74,000",
+     "COMEDK / JEE"
+    ],
+    [
+     "19",
+     "BMS College of Engineering",
+     "Bangalore, Karnataka",
+     "Bangalore",
+     "₹2,71,000",
+     "COMEDK / JEE"
+    ],
+    [
+     "20",
+     "Dayananda Sagar College of Engineering",
+     "Bangalore, Karnataka",
+     "Bangalore",
+     "₹2,84,000",
+     "COMEDK / Direct"
+    ],
+    [
+     "21",
+     "PES University (PESIT)",
+     "Bangalore, Karnataka",
+     "Bangalore",
+     "₹4,80,000",
+     "JEE / COMEDK"
+    ],
+    [
+     "22",
+     "Bangalore Institute of Technology",
+     "Bangalore, Karnataka",
+     "Bangalore",
+     "₹2,72,000",
+     "COMEDK / JEE"
+    ],
+    [
+     "23",
+     "JSS Academy of Technical Education",
+     "Bangalore, Karnataka",
+     "Bangalore",
+     "₹2,83,000",
+     "COMEDK / Direct"
+    ],
+    [
+     "24",
+     "Acharya Institute of Technology",
+     "Bangalore, Karnataka",
+     "Bangalore",
+     "₹2,70,000",
+     "COMEDK / Direct"
+    ],
+    [
+     "25",
+     "Nitte Meenakshi Institute of Technology",
+     "Bangalore, Karnataka",
+     "Bangalore",
+     "₹3,50,000",
+     "COMEDK / Direct"
+    ],
+    [
+     "26",
+     "Jain University",
+     "Bangalore, Karnataka",
+     "Bangalore",
+     "₹4,00,000",
+     "Direct / JEE"
+    ],
+    [
+     "27",
+     "Alliance University",
+     "Bangalore, Karnataka",
+     "Bangalore",
+     "₹3,50,000",
+     "Direct"
+    ],
+    [
+     "28",
+     "Reva University",
+     "Bangalore, Karnataka",
+     "Bangalore",
+     "₹2,25,000",
+     "Direct"
+    ],
+    [
+     "29",
+     "New Horizon College of Engineering",
+     "Bangalore, Karnataka",
+     "Bangalore",
+     "₹2,50,000",
+     "COMEDK / Direct"
+    ],
+    [
+     "30",
+     "East Point College of Engineering",
+     "Bangalore, Karnataka",
+     "Bangalore",
+     "₹2,45,000",
+     "COMEDK / Direct"
+    ],
+    [
+     "31",
+     "College of Engineering Pune (COEP)",
+     "Pune, Maharashtra",
+     "Pune",
+     "₹1,63,240",
+     "JEE / MHT-CET"
+    ],
+    [
+     "32",
+     "Pune Institute of Computer Technology",
+     "Pune, Maharashtra",
+     "Pune",
+     "₹90,000",
+     "MHT-CET"
+    ],
+    [
+     "33",
+     "MIT College of Engineering",
+     "Pune, Maharashtra",
+     "Pune",
+     "₹2,83,000",
+     "MHT-CET / Direct"
+    ],
+    [
+     "34",
+     "Vishwakarma Institute of Technology (VIT)",
+     "Pune, Maharashtra",
+     "Pune",
+     "₹1,92,000",
+     "MHT-CET"
+    ],
+    [
+     "35",
+     "Symbiosis Institute of Technology",
+     "Pune, Maharashtra",
+     "Pune",
+     "₹5,67,000",
+     "SET / Direct"
+    ],
+    [
+     "36",
+     "Veermata Jijabai Technological Institute (VJTI)",
+     "Mumbai, Maharashtra",
+     "Mumbai",
+     "₹85,000",
+     "MHT-CET"
+    ],
+    [
+     "37",
+     "Sardar Patel Institute of Technology (SPIT)",
+     "Mumbai, Maharashtra",
+     "Mumbai",
+     "₹1,77,000",
+     "MHT-CET"
+    ],
+    [
+     "38",
+     "D.J. Sanghvi College of Engineering",
+     "Mumbai, Maharashtra",
+     "Mumbai",
+     "₹2,03,000",
+     "MHT-CET / Direct"
+    ],
+    [
+     "39",
+     "K.J. Somaiya College of Engineering",
+     "Mumbai, Maharashtra",
+     "Mumbai",
+     "₹5,49,000",
+     "MHT-CET / Direct"
+    ],
+    [
+     "40",
+     "BITS Pilani",
+     "Pilani / Goa / Hyderabad",
+     "Multi-campus",
+     "₹6,46,000",
+     "BITSAT"
+    ],
+    [
+     "41",
+     "VIT University",
+     "Vellore / Chennai / Bhopal / AP",
+     "Multi-campus",
+     "₹1,98,000",
+     "VITEEE / Direct"
+    ],
+    [
+     "42",
+     "Amrita Vishwa Vidyapeetham",
+     "Coimbatore / Chennai / Bengaluru / Kerala",
+     "Multi-campus",
+     "₹1,50,000",
+     "AEEE / Direct"
+    ],
+    [
+     "43",
+     "SRM Institute of Science & Technology",
+     "Kattankulathur, Chennai",
+     "Chennai",
+     "₹4,75,000",
+     "SRMJEEE / Direct"
+    ],
+    [
+     "44",
+     "Manipal Institute of Technology",
+     "Manipal, Karnataka",
+     "Manipal",
+     "₹4,30,000+",
+     "MET / Direct"
+    ],
+    [
+     "45",
+     "Thapar Institute of Engineering & Technology",
+     "Patiala, Punjab",
+     "Punjab",
+     "₹4,78,000",
+     "JEE / Direct"
+    ]
+   ]
+  },
+  "score": {
+   "head": [
+    "JEE Main Percentile",
+    "College Options Available",
+    "Approx. Fee / Year"
+   ],
+   "rows": [
+    [
+     "99%+ / IIT Rank",
+     "IITs — Best branches via JEE Advanced",
+     "₹2 – 3 Lakhs"
+    ],
+    [
+     "90 – 98%",
+     "NITs, IIITs, BITS Pilani, top state colleges",
+     "₹1.5 – 6 Lakhs"
+    ],
+    [
+     "70 – 89%",
+     "Good private colleges — COMEDK / management quota",
+     "₹1.5 – 4.5 Lakhs"
+    ],
+    [
+     "Below 70%",
+     "Direct / management quota private colleges",
+     "₹1 – 3.5 Lakhs"
+    ],
+    [
+     "No JEE Score",
+     "State-level exams + private college direct admission",
+     "₹1 – 2.5 Lakhs"
+    ]
+   ]
+  },
+  "steps": [
+   "Gather JEE percentile, state rank or COMEDK rank.",
+   "Discuss branch, city and cost preferences.",
+   "Compare three to five suggested colleges.",
+   "Complete the selected application and prepare its documents before the deadline.",
+   "Follow the applicable admission route and payment instructions for confirmation.",
+   "Report with verified documents and the allotment letter."
+  ]
+ },
+ "mba": {
+  "title": "BBA / MBA / PGDM",
+  "listing": {
+   "head": [
+    "#",
+    "College",
+    "Campus / Location",
+    "City",
+    "Programme",
+    "Total fee",
+    "Management / Cap Range",
+    "Accepted exams"
+   ],
+   "rows": [
+    [
+     "1",
+     "Christ University",
+     "Bangalore, Karnataka",
+     "Bangalore",
+     "MBA",
+     "₹12 Lakhs",
+     "₹12 – 16 Lakhs",
+     "CAT · MAT · XAT"
+    ],
+    [
+     "2",
+     "Welingkar Institute of Management (WeSchool)",
+     "Bangalore, Karnataka",
+     "Bangalore",
+     "MBA / PGDM",
+     "₹14 Lakhs",
+     "₹18 – 20 Lakhs",
+     "College Exam · GMAT"
+    ],
+    [
+     "3",
+     "M.S. Ramaiah University of Applied Sciences (MSRUAS)",
+     "Bangalore, Karnataka",
+     "Bangalore",
+     "BBA / MBA",
+     "₹7.5 Lakhs",
+     "₹6 – 10 Lakhs",
+     "CAT · MAT · XAT · GMAT"
+    ],
+    [
+     "4",
+     "PES University",
+     "Bangalore, Karnataka",
+     "Bangalore",
+     "MBA",
+     "₹14 Lakhs",
+     "₹10 – 14 Lakhs",
+     "CAT · MAT · XAT · GMAT"
+    ],
+    [
+     "5",
+     "Acharya Institute of Management",
+     "Bangalore, Karnataka",
+     "Bangalore",
+     "MBA",
+     "₹9 Lakhs",
+     "₹2 – 4 Lakhs",
+     "CAT · MAT · XAT · GMAT"
+    ],
+    [
+     "6",
+     "Dayananda Sagar Business School",
+     "Bangalore, Karnataka",
+     "Bangalore",
+     "MBA",
+     "₹12 Lakhs",
+     "₹6 – 10 Lakhs",
+     "CAT · MAT · XAT · GMAT"
+    ],
+    [
+     "7",
+     "New Horizon College of Management",
+     "Bangalore, Karnataka",
+     "Bangalore",
+     "MBA",
+     "₹8 Lakhs",
+     "No Cap",
+     "CAT · MAT · XAT · GMAT"
+    ],
+    [
+     "8",
+     "Alliance University",
+     "Bangalore, Karnataka",
+     "Bangalore",
+     "MBA",
+     "₹15 Lakhs",
+     "₹6 – 10 Lakhs",
+     "CAT · MAT · XAT · GMAT"
+    ],
+    [
+     "9",
+     "Jain University",
+     "Bangalore, Karnataka",
+     "Bangalore",
+     "MBA",
+     "₹12 – 15 Lakhs",
+     "₹2 – 4 Lakhs",
+     "CAT · MAT · XAT · GMAT"
+    ],
+    [
+     "10",
+     "Welingkar Institute — WeSchool",
+     "Mumbai, Maharashtra",
+     "Mumbai",
+     "MBA / PGDM",
+     "₹14 Lakhs",
+     "₹20 Lakhs",
+     "CAT · MAT · XAT · GMAT"
+    ],
+    [
+     "11",
+     "NMIMS University",
+     "Mumbai, Maharashtra",
+     "Mumbai",
+     "MBA",
+     "₹15 Lakhs",
+     "₹26 Lakhs",
+     "NMAT · CAT · GMAT"
+    ],
+    [
+     "12",
+     "St. Xavier's Institute of Management (XIMR)",
+     "Mumbai, Maharashtra",
+     "Mumbai",
+     "MBA",
+     "₹12 – 14 Lakhs",
+     "₹14 Lakhs",
+     "CAT · XAT · College Exam"
+    ],
+    [
+     "13",
+     "JBIMS / SIMSREE (University of Mumbai)",
+     "Mumbai, Maharashtra (Government)",
+     "Mumbai",
+     "MMS / MBA",
+     "₹2 – 3 Lakhs",
+     "₹12 Lakhs Cap",
+     "CAT · State CET"
+    ],
+    [
+     "14",
+     "Savitribai Phule Pune University — PUMBA",
+     "Pune, Maharashtra",
+     "Pune",
+     "MBA",
+     "₹2 – 3 Lakhs",
+     "₹10 Lakhs Cap",
+     "CAT · State CET"
+    ],
+    [
+     "15",
+     "COEP Technological University — MBA",
+     "Pune, Maharashtra",
+     "Pune",
+     "MBA",
+     "₹2 – 3 Lakhs",
+     "₹10 Lakhs Cap",
+     "CAT · State CET"
+    ],
+    [
+     "16",
+     "Symbiosis Institute of Business Management (SIBM)",
+     "Pune, Maharashtra",
+     "Pune",
+     "MBA",
+     "₹16 Lakhs",
+     "—",
+     "SNAP · CAT"
+    ]
+   ]
+  },
+  "score": {
+   "head": [
+    "CAT Percentile",
+    "Best College Options",
+    "Approx. Total Fee"
+   ],
+   "rows": [
+    [
+     "95%+",
+     "IIM (A/B/C/L/K), XLRI Jamshedpur, FMS Delhi, MDI Gurgaon",
+     "₹10 – 25 Lakhs"
+    ],
+    [
+     "80 – 94%",
+     "IIM (Rohtak, Raipur, Shillong), NMIMS Mumbai, TAPMI, BIMTECH",
+     "₹8 – 15 Lakhs"
+    ],
+    [
+     "60 – 79%",
+     "Christ University, Welingkar, Alliance, PES, Symbiosis",
+     "₹6 – 16 Lakhs"
+    ],
+    [
+     "Below 60%",
+     "MS Ramaiah, New Horizon, Jain, Acharya, Dayananda Sagar",
+     "₹2 – 12 Lakhs"
+    ],
+    [
+     "MAT / XAT / GMAT",
+     "All private B-schools + select top institutions",
+     "₹5 – 14 Lakhs"
+    ]
+   ]
+  },
+  "steps": [
+   "Appear for your target entrance exam: CUET-UG, NPAT, or SET for BBA, or CAT (held each November), XAT, CMAT, NMAT, and MAT (offered four times yearly) for MBA/PGDM.",
+   "Share percentile, work experience and goals.",
+   "Compare four to six schools by specialisation, location and budget.",
+   "Prepare for group discussion, personal interview and written assessment where required.",
+   "Complete the school’s offer and seat-confirmation formalities.",
+   "Join the programme after completing the institution’s requirements."
+  ]
+ },
+ "law": {
+  "title": "Law",
+  "listing": {
+   "head": [
+    "#",
+    "College",
+    "Campus / Location",
+    "City",
+    "Programme",
+    "Annual fee",
+    "Admission route"
+   ],
+   "rows": [
+    [
+     "1",
+     "NLSIU — National Law School of India University",
+     "Bangalore, Karnataka",
+     "Bangalore",
+     "BA LLB (5 yr)",
+     "₹1.3 Lakhs",
+     "CLAT"
+    ],
+    [
+     "2",
+     "NLU Delhi — National Law University",
+     "New Delhi",
+     "New Delhi",
+     "BA LLB (5 yr)",
+     "₹1.5 Lakhs",
+     "AILET"
+    ],
+    [
+     "3",
+     "NALSAR University of Law",
+     "Hyderabad, Telangana",
+     "Hyderabad",
+     "BA LLB (5 yr)",
+     "₹1.8 Lakhs",
+     "CLAT"
+    ],
+    [
+     "4",
+     "WBNUJS Kolkata",
+     "Kolkata, West Bengal",
+     "Kolkata",
+     "BA LLB (5 yr)",
+     "₹1.2 Lakhs",
+     "CLAT"
+    ],
+    [
+     "5",
+     "NLU Jodhpur",
+     "Jodhpur, Rajasthan",
+     "Jodhpur",
+     "BA LLB (5 yr)",
+     "₹1.4 Lakhs",
+     "CLAT"
+    ],
+    [
+     "6",
+     "GNLU — Gujarat National Law University",
+     "Gandhinagar, Gujarat",
+     "Gandhinagar",
+     "BA LLB (5 yr)",
+     "₹1.6 Lakhs",
+     "CLAT"
+    ],
+    [
+     "7",
+     "RMNLU Lucknow",
+     "Lucknow, Uttar Pradesh",
+     "Lucknow",
+     "BA LLB (5 yr)",
+     "₹1.3 Lakhs",
+     "CLAT"
+    ],
+    [
+     "8",
+     "HNLU Raipur",
+     "Raipur, Chhattisgarh",
+     "Raipur",
+     "BA LLB (5 yr)",
+     "₹1.1 Lakhs",
+     "CLAT"
+    ],
+    [
+     "9",
+     "Jindal Global Law School",
+     "Sonipat, Haryana",
+     "Sonipat",
+     "BA LLB / LLB",
+     "₹4.5 – 6 Lakhs",
+     "JSAT / CLAT / Direct"
+    ],
+    [
+     "10",
+     "Symbiosis Law School",
+     "Pune, Maharashtra",
+     "Pune",
+     "BA LLB (5 yr)",
+     "₹3.5 Lakhs",
+     "SLAT / CLAT"
+    ],
+    [
+     "11",
+     "Christ University — School of Law",
+     "Bangalore, Karnataka",
+     "Bangalore",
+     "BA LLB (5 yr)",
+     "₹2.5 Lakhs",
+     "CLAT / College Exam"
+    ],
+    [
+     "12",
+     "Amity Law School",
+     "Noida / Delhi, UP",
+     "Noida",
+     "BA LLB / LLB",
+     "₹3 Lakhs",
+     "CLAT / Direct"
+    ],
+    [
+     "13",
+     "Jain University — School of Law",
+     "Bangalore, Karnataka",
+     "Bangalore",
+     "BA LLB (5 yr)",
+     "₹2.2 Lakhs",
+     "CLAT / Direct"
+    ],
+    [
+     "14",
+     "Alliance University — School of Law",
+     "Bangalore, Karnataka",
+     "Bangalore",
+     "BA LLB (5 yr)",
+     "₹2.8 Lakhs",
+     "CLAT / Direct"
+    ],
+    [
+     "15",
+     "SRM School of Law",
+     "Chennai, Tamil Nadu",
+     "Chennai",
+     "BA LLB (5 yr)",
+     "₹2.5 Lakhs",
+     "CLAT / Direct"
+    ],
+    [
+     "16",
+     "Manipal Law School",
+     "Manipal, Karnataka",
+     "Manipal",
+     "BA LLB (5 yr)",
+     "₹3 Lakhs",
+     "MET / CLAT / Direct"
+    ],
+    [
+     "17",
+     "UPES School of Law",
+     "Dehradun, Uttarakhand",
+     "Dehradun",
+     "BA LLB (5 yr)",
+     "₹3.5 Lakhs",
+     "CLAT / Direct"
+    ],
+    [
+     "18",
+     "Bennett University — School of Law",
+     "Greater Noida, UP",
+     "Greater Noida",
+     "BA LLB (5 yr)",
+     "₹3.2 Lakhs",
+     "CLAT / Direct"
+    ],
+    [
+     "19",
+     "Sharda University — School of Law",
+     "Greater Noida, UP",
+     "Greater Noida",
+     "BA LLB (5 yr)",
+     "₹2 Lakhs",
+     "CLAT / Direct"
+    ],
+    [
+     "20",
+     "Chanakya National Law University (CNLU)",
+     "Patna, Bihar",
+     "Patna",
+     "BA LLB (5 yr)",
+     "₹1.2 Lakhs",
+     "CLAT"
+    ]
+   ]
+  },
+  "score": {
+   "head": [
+    "CLAT Score / Rank",
+    "Best Options",
+    "Fee (Approx.)"
+   ],
+   "rows": [
+    [
+     "100+ / Top 500",
+     "NLSIU Bangalore, NLU Delhi (AILET), NALSAR Hyderabad",
+     "₹1 – 2.5 Lakhs / yr"
+    ],
+    [
+     "80 – 99 / 500 – 2,000",
+     "GNLU Gandhinagar, RGNUL, HNLU, NLU Jodhpur, RMNLU",
+     "₹1 – 2 Lakhs / yr"
+    ],
+    [
+     "60 – 79 / 2,000 – 5,000",
+     "Symbiosis, Christ, Amity, Bennett, Jindal",
+     "₹3 – 10 Lakhs / yr"
+    ],
+    [
+     "Below 60",
+     "Good private law colleges — management quota / direct",
+     "₹2 – 15 Lakhs / yr"
+    ],
+    [
+     "No CLAT Score",
+     "Private colleges with college-level entrance / direct admission",
+     "₹2 – 12 Lakhs / yr"
+    ]
+   ]
+  },
+  "steps": [
+   "Choose a 5-year integrated (BA LLB / BBA LLB) or 3-year LLB programme and register for AILET (NLU Delhi) or CLAT (participating National Law Universities).",
+   "Share score or rank with the adviser.",
+   "Shortlist institutions by rank, programme length, location and cost.",
+   "Submit documents and participate in the relevant counselling or private application process.",
+   "Complete the allotment and seat-confirmation requirements.",
+   "Report to the law school for joining."
+  ]
+ }
+}
