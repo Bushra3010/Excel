@@ -1,6 +1,5 @@
-import fs from "node:fs/promises";
 import path from "node:path";
-import { UPLOADS_DIR } from "@/lib/store";
+import { storage } from "@/lib/supabase";
 
 const TYPES: Record<string, string> = {
   ".png": "image/png",
@@ -11,15 +10,19 @@ const TYPES: Record<string, string> = {
   ".svg": "image/svg+xml",
 };
 
-/** Serves images uploaded through the admin panel (stored outside /public so they survive rebuilds). */
+/**
+ * Serves images uploaded through the admin panel from the private Supabase
+ * "uploads" bucket, so image links stay on this site and keep safe headers.
+ */
 export async function GET(_req: Request, { params }: { params: Promise<{ path: string[] }> }) {
   const { path: parts } = await params;
   const name = path.basename(parts.join("/"));
   const type = TYPES[path.extname(name).toLowerCase()];
-  if (!type || parts.length !== 1) return new Response("Not found", { status: 404 });
+  if (!type || parts.length !== 1 || !/^[a-z0-9][a-z0-9.-]*$/.test(name)) return new Response("Not found", { status: 404 });
   try {
-    const data = await fs.readFile(path.join(UPLOADS_DIR, name));
-    return new Response(new Uint8Array(data), {
+    const file = await storage.get(name);
+    if (!file) return new Response("Not found", { status: 404 });
+    return new Response(file.body, {
       headers: {
         "Content-Type": type,
         "Cache-Control": "public, max-age=31536000, immutable",

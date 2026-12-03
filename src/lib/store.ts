@@ -3,44 +3,30 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import crypto from "node:crypto";
 import { cacheLife, cacheTag } from "next/cache";
-import { parseFrontMatter, parsePage, serializeFrontMatter, type College, type PageDoc } from "./content";
+import { parsePage, serializeFrontMatter, type College, type PageDoc } from "./content";
 import { defaultSettings, type Settings } from "./site";
+import { db, eq, storage } from "./supabase";
 
 /**
- * File-based storage for everything the admin panel edits.
+ * Data access for everything the admin panel edits, stored in Supabase
+ * (tables: colleges, pages, settings, enquiries; storage bucket: uploads).
  * All public reads are cached under the "content" tag; every write calls
  * updateTag("content") (in the server actions) so the site refreshes at once.
- * To move to a database later, only this file needs to change.
+ * supabase/schema.sql creates the tables; scripts/seed-supabase.mjs copies
+ * the starter content from content/ into them.
  */
 
 const ROOT = process.cwd();
-const CONTENT = path.join(ROOT, "content");
-const PAGES = path.join(CONTENT, "pages");
-const COLLEGES_FILE = path.join(CONTENT, "colleges.json");
-const SETTINGS_FILE = path.join(CONTENT, "settings.json");
-const ENQUIRIES_FILE = path.join(ROOT, "storage", "enquiries.json");
-export const UPLOADS_DIR = path.join(ROOT, "storage", "uploads");
-
 export const CONTENT_TAG = "content";
 
-async function readJson<T>(file: string, fallback: T): Promise<T> {
-  try {
-    return JSON.parse(await fs.readFile(file, "utf8")) as T;
-  } catch (e) {
-    if ((e as NodeJS.ErrnoException).code === "ENOENT") return fallback;
-    throw e;
-  }
-}
+type CollegeRow = { slug: string; listing_number: number; data: College };
+type PageRow = { slug: string; path: string; title: string; description: string; body: string };
 
-/** Write via a temp file + rename so a crash never leaves half a file. */
-async function writeAtomic(file: string, data: string) {
-  await fs.mkdir(path.dirname(file), { recursive: true });
-  const tmp = `${file}.${crypto.randomBytes(4).toString("hex")}.tmp`;
-  await fs.writeFile(tmp, data, "utf8");
-  await fs.rename(tmp, file);
-}
-
-const writeJson = (file: string, value: unknown) => writeAtomic(file, JSON.stringify(value, null, 2) + "\n");
+const toRaw = (r: PageRow): RawPage => ({
+  slug: r.slug,
+  meta: { slug: r.slug, path: r.path, title: r.title, description: r.description },
+  body: r.body,
+});
 
 /* ================= Cached public reads ================= */
 
@@ -48,16 +34,15 @@ export async function getSettings(): Promise<Settings> {
   "use cache";
   cacheTag(CONTENT_TAG);
   cacheLife("max");
-  const saved = await readJson<Partial<Settings>>(SETTINGS_FILE, {});
-  return { ...defaultSettings, ...saved };
+  const rows = await db.select<{ data: Partial<Settings> }>("settings", { select: "data", id: eq(1) });
+  return { ...defaultSettings, ...(rows[0]?.data ?? {}) };
 }
 
 export async function getColleges(): Promise<College[]> {
   "use cache";
   cacheTag(CONTENT_TAG);
   cacheLife("max");
-  const list = await readJson<College[]>(COLLEGES_FILE, []);
-  return [...list].sort((a, b) => a.listing_number - b.listing_number);
+  return readCollegesRaw();
 }
 
 export async function getCollege(slug: string): Promise<College | undefined> {
@@ -68,10 +53,8 @@ export async function listPages(): Promise<PageDoc[]> {
   "use cache";
   cacheTag(CONTENT_TAG);
   cacheLife("max");
-  const files = (await fs.readdir(PAGES)).filter((f) => f.endsWith(".md")).sort();
-  return Promise.all(
-    files.map(async (f) => parsePage(f.replace(/\.md$/, ""), await fs.readFile(path.join(PAGES, f), "utf8"))),
-  );
+  const pages = await readPagesRaw();
+  return pages.map((p) => parsePage(p.slug, serializeFrontMatter(p.meta, p.body)));
 }
 
 export async function getPageByRoute(route: string) {
@@ -85,24 +68,33 @@ export async function getPageByFile(slug: string) {
 /* ================= Admin reads & writes (uncached) ================= */
 
 export async function readCollegesRaw() {
-  return readJson<College[]>(COLLEGES_FILE, []);
+  const rows = await db.select<CollegeRow>("colleges", { select: "data", order: "listing_number.asc,slug.asc" });
+  return rows.map((r) => r.data);
 }
 
+const safeCollegeSlug = (s: string) => {
+  if (!/^[a-z0-9][a-z0-9-]*$/.test(s)) throw new Error("The college URL can only use lowercase letters, numbers and dashes.");
+  return s;
+};
+
 export async function saveCollege(college: College, originalSlug?: string) {
-  const list = await readCollegesRaw();
-  const key = originalSlug ?? college.slug;
-  const idx = list.findIndex((c) => c.slug === key);
-  if (list.some((c, i) => c.slug === college.slug && i !== idx)) {
-    throw new Error(`Another college already uses the URL "${college.slug}".`);
+  const slug = safeCollegeSlug(college.slug);
+  const row: CollegeRow = { slug, listing_number: college.listing_number || 0, data: college };
+  if (!originalSlug || originalSlug === slug) {
+    if (!originalSlug && (await db.select("colleges", { select: "slug", slug: eq(slug) })).length)
+      throw new Error(`Another college already uses the URL "${slug}".`);
+    await db.upsert("colleges", row);
+    return;
   }
-  if (idx >= 0) list[idx] = college;
-  else list.push(college);
-  await writeJson(COLLEGES_FILE, list);
+  // Renamed: the new URL must be free, then swap the rows.
+  if ((await db.select("colleges", { select: "slug", slug: eq(slug) })).length)
+    throw new Error(`Another college already uses the URL "${slug}".`);
+  await db.insert("colleges", row);
+  await db.remove("colleges", { slug: eq(safeCollegeSlug(originalSlug)) });
 }
 
 export async function deleteCollege(slug: string) {
-  const list = await readCollegesRaw();
-  await writeJson(COLLEGES_FILE, list.filter((c) => c.slug !== slug));
+  await db.remove("colleges", { slug: eq(safeCollegeSlug(slug)) });
 }
 
 export type RawPage = { slug: string; meta: Record<string, string>; body: string };
@@ -113,31 +105,32 @@ const safeSlug = (s: string) => {
 };
 
 export async function readPagesRaw(): Promise<RawPage[]> {
-  const files = (await fs.readdir(PAGES)).filter((f) => f.endsWith(".md")).sort();
-  return Promise.all(files.map((f) => readPageRaw(f.replace(/\.md$/, "")) as Promise<RawPage>));
+  const rows = await db.select<PageRow>("pages", { select: "slug,path,title,description,body", order: "slug.asc" });
+  return rows.map(toRaw);
 }
 
 export async function readPageRaw(slug: string): Promise<RawPage | null> {
-  try {
-    const src = await fs.readFile(path.join(PAGES, `${safeSlug(slug)}.md`), "utf8");
-    const { data, body } = parseFrontMatter(src);
-    return { slug, meta: data, body };
-  } catch (e) {
-    if ((e as NodeJS.ErrnoException).code === "ENOENT") return null;
-    throw e;
-  }
+  const rows = await db.select<PageRow>("pages", { select: "slug,path,title,description,body", slug: eq(safeSlug(slug)) });
+  return rows[0] ? toRaw(rows[0]) : null;
 }
 
 export async function savePage(slug: string, meta: Record<string, string>, body: string) {
-  await writeAtomic(path.join(PAGES, `${safeSlug(slug)}.md`), serializeFrontMatter({ slug, ...meta }, body));
+  await db.upsert<PageRow & { updated_at: string }>("pages", {
+    slug: safeSlug(slug),
+    path: meta.path || `/${slug}`,
+    title: meta.title ?? "",
+    description: meta.description ?? "",
+    body: body.trim() + "\n",
+    updated_at: new Date().toISOString(),
+  });
 }
 
 export async function deletePage(slug: string) {
-  await fs.unlink(path.join(PAGES, `${safeSlug(slug)}.md`));
+  await db.remove("pages", { slug: eq(safeSlug(slug)) });
 }
 
 export async function saveSettings(s: Settings) {
-  await writeJson(SETTINGS_FILE, s);
+  await db.upsert("settings", { id: 1, data: s, updated_at: new Date().toISOString() });
 }
 
 /* ================= Enquiries (lead form) ================= */
@@ -158,35 +151,60 @@ export type Enquiry = {
   notes?: string;
 };
 
+type EnquiryRow = Omit<Enquiry, "createdAt" | "city" | "stage" | "college" | "page" | "notes"> & {
+  created_at: string;
+  city: string | null;
+  stage: string | null;
+  college: string | null;
+  page: string | null;
+  notes: string | null;
+};
+
+const fromRow = ({ created_at, city, stage, college, page, notes, ...r }: EnquiryRow): Enquiry => ({
+  ...r,
+  createdAt: created_at,
+  ...(city ? { city } : {}),
+  ...(stage ? { stage } : {}),
+  ...(college ? { college } : {}),
+  ...(page ? { page } : {}),
+  ...(notes ? { notes } : {}),
+});
+
+const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+
 export async function listEnquiries() {
-  const list = await readJson<Enquiry[]>(ENQUIRIES_FILE, []);
-  return list.sort((a, b) => b.createdAt.localeCompare(a.createdAt));
+  const rows = await db.select<EnquiryRow>("enquiries", { select: "*", order: "created_at.desc" });
+  return rows.map(fromRow);
 }
 
 export async function addEnquiry(e: Omit<Enquiry, "id" | "createdAt" | "status">) {
-  const list = await readJson<Enquiry[]>(ENQUIRIES_FILE, []);
-  const item: Enquiry = { ...e, id: crypto.randomUUID(), createdAt: new Date().toISOString(), status: "new" };
-  list.push(item);
-  await writeJson(ENQUIRIES_FILE, list);
-  return item;
+  const row = await db.insert("enquiries", {
+    name: e.name,
+    phone: e.phone,
+    city: e.city ?? null,
+    stage: e.stage ?? null,
+    course: e.course,
+    locations: e.locations,
+    budget: e.budget,
+    college: e.college ?? null,
+    page: e.page ?? null,
+  });
+  return fromRow(row as unknown as EnquiryRow);
 }
 
 export async function updateEnquiry(id: string, patch: Partial<Pick<Enquiry, "status" | "notes">>) {
-  const list = await readJson<Enquiry[]>(ENQUIRIES_FILE, []);
-  const i = list.findIndex((x) => x.id === id);
-  if (i < 0) return;
-  list[i] = { ...list[i], ...patch };
-  await writeJson(ENQUIRIES_FILE, list);
+  if (!UUID.test(id) || !Object.keys(patch).length) return;
+  await db.update("enquiries", { id: eq(id) }, patch);
 }
 
 export async function deleteEnquiry(id: string) {
-  const list = await readJson<Enquiry[]>(ENQUIRIES_FILE, []);
-  await writeJson(ENQUIRIES_FILE, list.filter((x) => x.id !== id));
+  if (!UUID.test(id)) return;
+  await db.remove("enquiries", { id: eq(id) });
 }
 
 /* ================= Media uploads ================= */
 
-const IMAGE_TYPES: Record<string, string> = {
+export const IMAGE_TYPES: Record<string, string> = {
   "image/png": ".png",
   "image/jpeg": ".jpg",
   "image/webp": ".webp",
@@ -201,29 +219,17 @@ export async function saveUpload(file: File) {
   if (file.size > MAX_UPLOAD_BYTES) throw new Error("Images must be 5 MB or smaller.");
   const base = path.basename(file.name, path.extname(file.name)).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 40) || "image";
   const name = `${base}-${crypto.randomBytes(3).toString("hex")}${ext}`;
-  await fs.mkdir(UPLOADS_DIR, { recursive: true });
-  await fs.writeFile(path.join(UPLOADS_DIR, name), Buffer.from(await file.arrayBuffer()));
+  await storage.put(name, await file.arrayBuffer(), file.type);
   return `/uploads/${name}`;
 }
 
 export async function listUploads() {
-  try {
-    const files = await fs.readdir(UPLOADS_DIR);
-    const items = await Promise.all(
-      files.map(async (f) => ({ name: f, stat: await fs.stat(path.join(UPLOADS_DIR, f)) })),
-    );
-    return items
-      .filter((i) => i.stat.isFile() && !i.name.startsWith("."))
-      .sort((a, b) => b.stat.mtimeMs - a.stat.mtimeMs)
-      .map((i) => ({ name: i.name, url: `/uploads/${i.name}`, size: i.stat.size, modified: i.stat.mtime.toISOString() }));
-  } catch {
-    return [];
-  }
+  const items = await storage.list();
+  return items.map((i) => ({ name: i.name, url: `/uploads/${i.name}`, size: i.size, modified: i.created }));
 }
 
 export async function deleteUpload(name: string) {
-  const clean = path.basename(name);
-  await fs.unlink(path.join(UPLOADS_DIR, clean));
+  await storage.remove(path.basename(name));
 }
 
 /** Images shipped with the site (crawled college logos and photos), for the media picker. */
