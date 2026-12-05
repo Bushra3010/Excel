@@ -129,4 +129,4 @@ Check the relevant regulator, for example AICTE for technical and management pro
 
 Share your course, budget and preferred area. We’ll help you compare options and admission routes.
 
-[Request guidance](#enquiry) [Chat on WhatsApp](https://wa.me/919380321263?text=Hi%2C%20I'd%20like%20help%20exploring%20college%20options.)
+[Request guidance](#enquiry) [Chat on WhatsApp](https://wa.me/919108496493?text=Hi%2C%20I'd%20like%20help%20exploring%20college%20options.)

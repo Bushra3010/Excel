@@ -88,7 +88,7 @@ We help you compare. Admission decisions stay with the institutions, and we neve
 
 ## Start with what you want to study
 
-[Explore admissions guide](/admissions) [Chat on WhatsApp](https://wa.me/919380321263?text=Hi%2C%20I'd%20like%20help%20exploring%20college%20options.)
+[Explore admissions guide](/admissions) [Chat on WhatsApp](https://wa.me/919108496493?text=Hi%2C%20I'd%20like%20help%20exploring%20college%20options.)
 
 - [01 B.Tech Compare B.Tech and B.E. campuses by annual tuition, city and admission route—from JEE Main and COMEDK to state and direct applications.](/admissions/btech)
 - [02 BBA / MBA / PGDM Compare BBA, MBA and PGDM programmes by entrance exam (NPAT, SET, CUET, CAT, XAT, MAT, GMAT), total programme fee and city across Bengaluru, Mumbai and Pune.](/admissions/mba)

@@ -147,4 +147,4 @@ It depends on hostel vs. PG, location and lifestyle. Ask each college for curren
 
 Tell us your branch, budget and entrance status. We’ll help you understand which colleges and routes are realistic.
 
-[Request guidance](#enquiry) [Chat on WhatsApp](https://wa.me/919380321263?text=Hi%2C%20I'd%20like%20help%20exploring%20college%20options.)
+[Request guidance](#enquiry) [Chat on WhatsApp](https://wa.me/919108496493?text=Hi%2C%20I'd%20like%20help%20exploring%20college%20options.)

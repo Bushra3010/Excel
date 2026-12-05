@@ -20,6 +20,6 @@ Two quick steps, then a counsellor calls with options worth exploring.
 
 Mon–Sat, 9am–7pm IST No admission guarantees. No pressure.
 
-[Prefer WhatsApp? Chat with us](https://wa.me/919380321263?text=Hi%2C%20I'd%20like%20help%20exploring%20college%20options.)
+[Prefer WhatsApp? Chat with us](https://wa.me/919108496493?text=Hi%2C%20I'd%20like%20help%20exploring%20college%20options.)
 
 [[form]]

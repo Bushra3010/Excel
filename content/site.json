@@ -38,10 +38,10 @@
   },
   "contact": {
     "email": "bestcollegechoices1@gmail.com",
-    "phone_display": "+91 93803 21263",
-    "phone_tel": "+919380321263",
-    "whatsapp_number": "919380321263",
-    "whatsapp_link": "https://wa.me/919380321263?text=Hi%2C%20I'd%20like%20help%20exploring%20college%20options.",
+    "phone_display": "+91 91084 96493",
+    "phone_tel": "+919108496493",
+    "whatsapp_number": "919108496493",
+    "whatsapp_link": "https://wa.me/919108496493?text=Hi%2C%20I'd%20like%20help%20exploring%20college%20options.",
     "whatsapp_default_message": "Hi, I'd like help exploring college options.",
     "hours": "Mon–Sat, 9am–7pm IST",
     "hours_structured": {
@@ -137,7 +137,7 @@
     "ctas": [
       {
         "label": "WhatsApp Enquiry",
-        "href": "https://wa.me/919380321263?text=Hi%2C%20I'd%20like%20help%20exploring%20college%20options."
+        "href": "https://wa.me/919108496493?text=Hi%2C%20I'd%20like%20help%20exploring%20college%20options."
       },
       {
         "label": "Get Guidance",
@@ -179,7 +179,7 @@
       },
       {
         "label": "WhatsApp Enquiry",
-        "href": "https://wa.me/919380321263?text=Hi%2C%20I'd%20like%20help%20exploring%20college%20options."
+        "href": "https://wa.me/919108496493?text=Hi%2C%20I'd%20like%20help%20exploring%20college%20options."
       }
     ]
   },
@@ -214,12 +214,12 @@
         "href": "mailto:bestcollegechoices1@gmail.com"
       },
       {
-        "label": "+91 93803 21263",
-        "href": "tel:+919380321263"
+        "label": "+91 91084 96493",
+        "href": "tel:+919108496493"
       },
       {
         "label": "WhatsApp support",
-        "href": "https://wa.me/919380321263?text=Hi%2C%20I'd%20like%20help%20exploring%20college%20options."
+        "href": "https://wa.me/919108496493?text=Hi%2C%20I'd%20like%20help%20exploring%20college%20options."
       }
     ],
     "columns": [
@@ -391,7 +391,7 @@
     },
     "description": "Independent college admissions guidance for students and families across India, covering Engineering (B.Tech), Management (BBA, MBA/PGDM), Law (BA LLB/BBA LLB/LLB), Computer Applications (BCA/MCA), and Commerce.",
     "email": "bestcollegechoices1@gmail.com",
-    "telephone": "+91 93803 21263",
+    "telephone": "+91 91084 96493",
     "publishingPrinciples": "https://bestcollegechoices.com/en/disclosures",
     "address": {
       "@type": "PostalAddress",
@@ -399,7 +399,7 @@
     },
     "contactPoint": {
       "@type": "ContactPoint",
-      "telephone": "+91 93803 21263",
+      "telephone": "+91 91084 96493",
       "email": "bestcollegechoices1@gmail.com",
       "contactType": "admissions guidance",
       "areaServed": "IN",

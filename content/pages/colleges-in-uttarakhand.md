@@ -65,4 +65,4 @@ Not always. Ask whether first-year hostel places are guaranteed and how rooms ar
 
 Tell us your course and budget. We’ll help you understand total costs and which options to explore.
 
-[Request guidance](#enquiry) [Chat on WhatsApp](https://wa.me/919380321263?text=Hi%2C%20I'd%20like%20help%20exploring%20college%20options.)
+[Request guidance](#enquiry) [Chat on WhatsApp](https://wa.me/919108496493?text=Hi%2C%20I'd%20like%20help%20exploring%20college%20options.)

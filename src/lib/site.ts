@@ -20,10 +20,10 @@ export const defaultSettings: Settings = {
   tagline: "Find the college that fits your goals",
   description:
     "Explore colleges by course, budget and city. Independent admissions guidance for Engineering, MBA and Law in Bengaluru, Delhi NCR, Pune, Mumbai and Uttarakhand.",
-  whatsappNumber: "919380321263",
+  whatsappNumber: "919108496493",
   whatsappMessage: "Hi, I'd like help exploring college options.",
-  phoneDisplay: "+91 93803 21263",
-  phoneTel: "+919380321263",
+  phoneDisplay: "+91 91084 96493",
+  phoneTel: "+919108496493",
   email: "bestcollegechoices1@gmail.com",
   hours: "Mon–Sat, 9am–7pm IST",
   heroWords: ["goals", "budget", "city", "rank", "future"],

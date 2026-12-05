@@ -153,4 +153,4 @@ Not always. Many states and private institutions use their own tests or Class 12
 
 Tell us your preferred branch, city and budget. We’ll help you understand which options are realistic.
 
-[Request guidance](#enquiry) [Chat on WhatsApp](https://wa.me/919380321263?text=Hi%2C%20I'd%20like%20help%20exploring%20college%20options.)
+[Request guidance](#enquiry) [Chat on WhatsApp](https://wa.me/919108496493?text=Hi%2C%20I'd%20like%20help%20exploring%20college%20options.)
