@@ -80,6 +80,25 @@ body {
   font-family: var(--font-sans);
 }
 
+/* Phones: Plus Jakarta Sans sets tight at small sizes, so give letters and
+   lines a little more room. Unlayered, so it wins over Tailwind's
+   tracking-tight / leading-* utilities on headings. */
+@media (max-width: 639px) {
+  body {
+    letter-spacing: 0.012em;
+    word-spacing: 0.03em;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+  h1, h2, h3 {
+    letter-spacing: -0.005em;
+    line-height: 1.18;
+    word-spacing: 0.02em;
+  }
+  h1.text-5xl { font-size: 2.6rem; }
+  .eyebrow { letter-spacing: 0.12em; }
+}
+
 /* Faint grid backdrop used behind hero sections */
 .bg-grid {
   background-image:
