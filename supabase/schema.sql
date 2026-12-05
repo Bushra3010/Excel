@@ -52,6 +52,7 @@ alter table public.settings  enable row level security;
 alter table public.enquiries enable row level security;
 
 revoke all on public.colleges, public.pages, public.settings, public.enquiries from anon, authenticated;
+grant select, insert, update, delete on public.colleges, public.pages, public.settings, public.enquiries to service_role;
 
 -- Private bucket for images uploaded in the admin. The site serves them
 -- itself at /uploads/<name>, with safe headers.
