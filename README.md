@@ -1,36 +1,36 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Excel Admission
 
-## Getting Started
+College admissions website with an admin panel (Next.js 16, App Router).
 
-First, run the development server:
+- **Live site:** https://excelcounsul.vercel.app — admin at `/admin`
+- **Hosting:** Vercel project `excle/excelcounsul`, deployed automatically on every push to `main`
+- **Data:** Supabase — tables `colleges`, `pages`, `settings`, `enquiries`, and a private `uploads` bucket for images
+
+## Environment variables
+
+Set these in `.env.local` for local work and in the Vercel project settings (never commit them):
+
+| Name | What it is |
+| --- | --- |
+| `ADMIN_PASSWORD` | Password for the admin panel |
+| `ADMIN_SECRET` | Long random string used to sign admin sessions |
+| `SUPABASE_URL` | `https://<project-ref>.supabase.co` |
+| `SUPABASE_SECRET_KEY` | Supabase secret (service role) key — server only |
+
+## Local development
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Setting up a new Supabase project
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1. Run `supabase/schema.sql` in the Supabase SQL editor.
+2. Copy the starter content from `content/` into the database:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+node --env-file=.env.local scripts/seed-supabase.mjs
+```
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Add `--force` to overwrite rows that already exist.
