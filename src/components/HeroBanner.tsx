@@ -44,18 +44,18 @@ export default function HeroBanner({
     return () => clearTimeout(t);
   }, [i, paused, go, many]);
 
-  // Phones: a swipeable row of cards. Keep it in step with `i` both ways.
+  // Phones: one full-width card at a time, swipeable. Keep it in step with `i` both ways.
   const rail = useRef<HTMLDivElement>(null);
   const cardIndex = () => {
     const el = rail.current;
     const card = el?.firstElementChild as HTMLElement | null;
-    return el && card ? Math.round(el.scrollLeft / (card.offsetWidth + 12)) : 0;
+    return el && card ? Math.round(el.scrollLeft / (card.offsetWidth + 16)) : 0;
   };
   useEffect(() => {
     const el = rail.current;
     const card = el?.children[i] as HTMLElement | undefined;
     if (!el || !card || el.offsetParent === null || cardIndex() === i) return;
-    el.scrollTo({ left: card.offsetLeft - el.offsetLeft - 16, behavior: "smooth" });
+    el.scrollTo({ left: card.offsetLeft - el.offsetLeft, behavior: "smooth" });
   }, [i]);
 
   const s = slides[i];
@@ -64,7 +64,7 @@ export default function HeroBanner({
 
   return (
     <div onMouseEnter={() => setPaused(true)} onMouseLeave={() => setPaused(false)}>
-      {/* PHONES: swipeable photo cards, the next one peeking in */}
+      {/* PHONES: one full-width photo card at a time; swipe for the next */}
       <div className="sm:hidden">
         {as === "h1" && <Title className="sr-only">{slides[0]?.title}</Title>}
         <div
@@ -74,14 +74,14 @@ export default function HeroBanner({
             if (n !== i) setI(n);
           }}
           onTouchStart={() => setPaused(true)}
-          className="-mx-4 flex snap-x snap-mandatory gap-3 overflow-x-auto scroll-px-4 px-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+          className="flex snap-x snap-mandatory gap-4 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
           aria-roledescription={many ? "carousel" : undefined}
         >
           {slides.map((sl, n) => {
             const body = (
               <>
                 <span className="relative block aspect-[16/10] bg-navy-50">
-                  <Image src={sl.src} alt={sl.alt} fill priority={n === 0} sizes="88vw" className="object-cover" />
+                  <Image src={sl.src} alt={sl.alt} fill priority={n === 0} sizes="100vw" className="object-cover" />
                   {sl.tag && <span className="absolute left-3 top-3 rounded-full bg-sun px-2.5 py-1 text-[10px] font-bold tracking-wider text-navy-950 uppercase">{sl.tag}</span>}
                 </span>
                 <span className="flex flex-1 items-center gap-3 bg-navy-600 px-4 py-3.5 text-white">
@@ -98,7 +98,7 @@ export default function HeroBanner({
                 </span>
               </>
             );
-            const cls = `flex w-[88%] shrink-0 snap-center flex-col overflow-hidden rounded-2xl border border-line ${many ? "" : "w-full"}`;
+            const cls = "flex w-full shrink-0 snap-start flex-col overflow-hidden rounded-2xl border border-line";
             return sl.href ? (
               <Link key={sl.src + n} href={sl.href} className={cls} aria-label={sl.cta ? `${sl.title}: ${sl.cta}` : sl.title}>{body}</Link>
             ) : (
