@@ -30,4 +30,4 @@ This notice explains how Excel Admission (“we”) collects and uses personal d
 
 ## Retention and your rights
 
-We keep enquiry data only as long as needed to provide guidance and meet legal obligations. You can ask us to access, correct or delete your data, or withdraw consent, by writing to [bestcollegechoices1@gmail.com](mailto:bestcollegechoices1@gmail.com).
+We keep enquiry data only as long as needed to provide guidance and meet legal obligations. You can ask us to access, correct or delete your data, or withdraw consent, by writing to [exceladmissionservices@gmail.com](mailto:exceladmissionservices@gmail.com).

@@ -26,7 +26,7 @@ Our Admissions Research Desk audits entrance test routes (JEE Main/Advanced, COM
 - **Editorial Desk:** Excel Admission Counselling Desk
 - **Last comprehensive audit:** December 2026 (2027 Intake)
 - **Support hours:** Mon–Sat, 9am–7pm IST
-- **Contact email:** [bestcollegechoices1@gmail.com](mailto:bestcollegechoices1@gmail.com)
+- **Contact email:** [exceladmissionservices@gmail.com](mailto:exceladmissionservices@gmail.com)
 
 ## Primary regulatory & counselling sources we cross-check
 

@@ -37,7 +37,7 @@
     "note": "You can change it any time from the top of the page."
   },
   "contact": {
-    "email": "bestcollegechoices1@gmail.com",
+    "email": "exceladmissionservices@gmail.com",
     "phone_display": "+91 91084 96493",
     "phone_tel": "+919108496493",
     "whatsapp_number": "919108496493",
@@ -210,8 +210,8 @@
     "blurb": "Ready to start?",
     "contact_links": [
       {
-        "label": "bestcollegechoices1@gmail.com",
-        "href": "mailto:bestcollegechoices1@gmail.com"
+        "label": "exceladmissionservices@gmail.com",
+        "href": "mailto:exceladmissionservices@gmail.com"
       },
       {
         "label": "+91 91084 96493",
@@ -390,7 +390,7 @@
       "@id": "https://bestcollegechoices.com/#logo"
     },
     "description": "Independent college admissions guidance for students and families across India, covering Engineering (B.Tech), Management (BBA, MBA/PGDM), Law (BA LLB/BBA LLB/LLB), Computer Applications (BCA/MCA), and Commerce.",
-    "email": "bestcollegechoices1@gmail.com",
+    "email": "exceladmissionservices@gmail.com",
     "telephone": "+91 91084 96493",
     "publishingPrinciples": "https://bestcollegechoices.com/en/disclosures",
     "address": {
@@ -400,7 +400,7 @@
     "contactPoint": {
       "@type": "ContactPoint",
       "telephone": "+91 91084 96493",
-      "email": "bestcollegechoices1@gmail.com",
+      "email": "exceladmissionservices@gmail.com",
       "contactType": "admissions guidance",
       "areaServed": "IN",
       "availableLanguage": [
