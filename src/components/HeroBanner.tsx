@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 
 export type BannerSlide = {
   src: string;
@@ -44,15 +44,74 @@ export default function HeroBanner({
     return () => clearTimeout(t);
   }, [i, paused, go, many]);
 
+  // Phones: a swipeable row of cards. Keep it in step with `i` both ways.
+  const rail = useRef<HTMLDivElement>(null);
+  const cardIndex = () => {
+    const el = rail.current;
+    const card = el?.firstElementChild as HTMLElement | null;
+    return el && card ? Math.round(el.scrollLeft / (card.offsetWidth + 12)) : 0;
+  };
+  useEffect(() => {
+    const el = rail.current;
+    const card = el?.children[i] as HTMLElement | undefined;
+    if (!el || !card || el.offsetParent === null || cardIndex() === i) return;
+    el.scrollTo({ left: card.offsetLeft - el.offsetLeft - 16, behavior: "smooth" });
+  }, [i]);
+
   const s = slides[i];
   const Title = as;
   const height = size === "lg" ? "lg:h-[min(30rem,62vh)]" : "lg:h-[min(24rem,52vh)]";
 
   return (
     <div onMouseEnter={() => setPaused(true)} onMouseLeave={() => setPaused(false)}>
-      <div className="relative" aria-roledescription={many ? "carousel" : undefined}>
+      {/* PHONES: swipeable photo cards, the next one peeking in */}
+      <div className="sm:hidden">
+        {as === "h1" && <Title className="sr-only">{slides[0]?.title}</Title>}
+        <div
+          ref={rail}
+          onScroll={() => {
+            const n = cardIndex();
+            if (n !== i) setI(n);
+          }}
+          onTouchStart={() => setPaused(true)}
+          className="-mx-4 flex snap-x snap-mandatory gap-3 overflow-x-auto scroll-px-4 px-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+          aria-roledescription={many ? "carousel" : undefined}
+        >
+          {slides.map((sl, n) => {
+            const body = (
+              <>
+                <span className="relative block aspect-[16/10] bg-navy-50">
+                  <Image src={sl.src} alt={sl.alt} fill priority={n === 0} sizes="88vw" className="object-cover" />
+                  {sl.tag && <span className="absolute left-3 top-3 rounded-full bg-sun px-2.5 py-1 text-[10px] font-bold tracking-wider text-navy-950 uppercase">{sl.tag}</span>}
+                </span>
+                <span className="flex flex-1 items-center gap-3 bg-navy-600 px-4 py-3.5 text-white">
+                  {logo && (
+                    <span className="grid h-10 w-10 shrink-0 place-items-center rounded-lg bg-white">
+                      <Image src={logo} alt="" width={32} height={32} unoptimized={logo.endsWith(".svg")} className="h-7 w-7 object-contain" />
+                    </span>
+                  )}
+                  <span className="min-w-0 flex-1">
+                    <span className="block text-[17px] font-bold leading-snug">{sl.title}</span>
+                    {sl.sub && <span className="mt-0.5 block truncate text-xs text-white/80">{sl.sub}</span>}
+                  </span>
+                  {sl.href && <span className="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-white text-navy-700" aria-hidden>→</span>}
+                </span>
+              </>
+            );
+            const cls = `flex w-[88%] shrink-0 snap-center flex-col overflow-hidden rounded-2xl border border-line ${many ? "" : "w-full"}`;
+            return sl.href ? (
+              <Link key={sl.src + n} href={sl.href} className={cls} aria-label={sl.cta ? `${sl.title}: ${sl.cta}` : sl.title}>{body}</Link>
+            ) : (
+              <div key={sl.src + n} className={cls}>{body}</div>
+            );
+          })}
+        </div>
+      </div>
+
+      {/* TABLET AND UP */}
+      <div className="relative hidden sm:block" aria-roledescription={many ? "carousel" : undefined}>
         {/* photos */}
-        <div className={`relative aspect-[16/9] overflow-hidden rounded-2xl bg-navy-50 sm:aspect-[16/7] lg:aspect-auto ${height} lg:rounded-3xl`}>
+        <div className={`relative aspect-[16/7] overflow-hidden rounded-2xl bg-navy-50 lg:aspect-auto ${height} lg:rounded-3xl`}>
           {slides.map((sl, n) => (
             <div key={sl.src + n} className={`absolute inset-0 transition-opacity duration-700 ease-out ${n === i ? "opacity-100" : "opacity-0"}`} aria-hidden={n !== i}>
               <Image src={sl.src} alt={sl.alt} fill priority={n === 0} sizes="(min-width:1024px) 95vw, 100vw" className={`object-cover ${n === i ? "animate-kenburns" : ""}`} />
@@ -70,8 +129,8 @@ export default function HeroBanner({
           )}
         </div>
 
-        {/* words: below the photo on phones, a solid panel over its lower-left corner from tablet up */}
-        <div className="relative -mt-6 mx-3 rounded-2xl bg-navy-600 p-4 text-white sm:absolute sm:bottom-6 sm:left-6 sm:m-0 sm:max-w-[min(34rem,60%)] sm:p-6 lg:bottom-10 lg:left-10 lg:p-8">
+        {/* words: a solid panel over the photo's lower-left corner */}
+        <div className="absolute bottom-6 left-6 max-w-[min(34rem,60%)] rounded-2xl bg-navy-600 p-6 text-white lg:bottom-10 lg:left-10 lg:p-8">
           <div key={i} className="animate-slide-up">
             <div className="flex items-center gap-3">
               {logo && (
