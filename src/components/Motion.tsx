@@ -3,7 +3,11 @@
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 
-/** Watches every [data-reveal] / [data-stagger] element and marks it visible on scroll. */
+/**
+ * Watches every [data-reveal] / [data-stagger] element and marks it visible on scroll.
+ * It can add `is-visible` before a streamed page segment hydrates, so those elements
+ * carry `suppressHydrationWarning` to keep React from flagging the extra class.
+ */
 export function RevealObserver() {
   const pathname = usePathname();
   useEffect(() => {

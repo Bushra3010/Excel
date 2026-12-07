@@ -1,11 +1,15 @@
 import Link from "next/link";
+import HeroBanner from "./HeroBanner";
 
+/** Page header: breadcrumbs, then a picture banner carrying the page title, then any intro text. */
 export default function PageHero({
   eyebrow,
   title,
   lead,
   meta,
   crumbs,
+  images,
+  logo,
   children,
 }: {
   eyebrow?: string;
@@ -13,35 +17,35 @@ export default function PageHero({
   lead?: string[];
   meta?: string;
   crumbs?: { label: string; href?: string }[];
+  images: string[];
+  logo?: string | null;
   children?: React.ReactNode;
 }) {
+  // A short first line rides on the banner; longer intro text goes underneath it.
+  const short = lead?.[0] && lead[0].length <= 120 ? lead[0] : undefined;
+  const rest = (short ? lead?.slice(1) : lead) ?? [];
+
   return (
-    <section className="relative overflow-hidden border-b border-line bg-gradient-to-b from-navy-50 to-white">
-      <div className="bg-grid absolute inset-0 [mask-image:linear-gradient(to_bottom,black,transparent)]" aria-hidden />
-      <div className="absolute -right-24 -top-24 h-72 w-72 rounded-full bg-brand-200/40 blur-3xl" aria-hidden />
-      <div className="container-x relative animate-slide-up py-14 sm:py-20">
+    <section className="border-b border-line bg-white">
+      <div className="container-x pt-4 pb-8 sm:pt-6 sm:pb-10">
         {crumbs && (
-          <nav aria-label="Breadcrumb" className="mb-6 text-sm text-muted">
+          <nav aria-label="Breadcrumb" className="mb-3 truncate text-xs text-muted sm:mb-4 sm:text-sm">
             {crumbs.map((c, i) => (
               <span key={i}>
-                {i > 0 && <span className="mx-2">/</span>}
+                {i > 0 && <span className="mx-1.5 sm:mx-2">/</span>}
                 {c.href ? <Link href={c.href} className="hover:text-navy-700">{c.label}</Link> : <span className="text-navy-800">{c.label}</span>}
               </span>
             ))}
           </nav>
         )}
-        {eyebrow && (
-          <span className="inline-flex items-center gap-2 rounded-full border border-navy-100 bg-white px-3.5 py-1.5 text-xs font-bold tracking-wide text-navy-700 uppercase shadow-sm">
-            <span className="h-1.5 w-1.5 rounded-full bg-brand-500" />
-            {eyebrow}
-          </span>
-        )}
-        <h1 className="mt-5 max-w-4xl text-4xl font-extrabold tracking-tight text-navy-950 sm:text-5xl lg:text-6xl">
-          {title}
-        </h1>
-        <div className="mt-5 h-1 w-16 rounded-full bg-brand-500" />
-        {lead?.map((l) => (
-          <p key={l} className="mt-5 max-w-3xl text-lg leading-8 text-slate-600">{l}</p>
+        <HeroBanner
+          as="h1"
+          size="md"
+          logo={logo}
+          slides={images.map((src) => ({ src, alt: "", tag: eyebrow, title, sub: short }))}
+        />
+        {rest.map((l) => (
+          <p key={l} className="mt-5 max-w-4xl text-base leading-7 text-slate-600 sm:text-lg sm:leading-8">{l}</p>
         ))}
         {meta && <p className="mt-4 text-sm text-muted" dangerouslySetInnerHTML={{ __html: meta.replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a class="font-semibold text-navy-600 hover:underline" href="$2">$1</a>') }} />}
         {children}

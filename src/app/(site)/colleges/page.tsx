@@ -5,6 +5,7 @@ import CollegeDirectory from "@/components/CollegeDirectory";
 import CtaBand from "@/components/CtaBand";
 import { getColleges, getPageByFile } from "@/lib/store";
 import { toDir } from "@/lib/dir";
+import { bannerImagesForRoute } from "@/lib/banners";
 
 export async function generateMetadata(): Promise<Metadata> {
   const p = await getPageByFile("colleges");
@@ -24,8 +25,9 @@ export default async function CollegesPage() {
         title={hero.h1}
         lead={hero.lead}
         crumbs={[{ label: "Home", href: "/" }, { label: "All colleges" }]}
+        images={bannerImagesForRoute("/colleges")}
       >
-        <div className="mt-7 flex flex-wrap gap-2">
+        <div className="mt-5 flex flex-wrap gap-2">
           <Link href="/admissions/btech" className="chip hover:bg-navy-100">B.Tech · {count("btech")}</Link>
           <Link href="/admissions/mba" className="chip hover:bg-navy-100">BBA / MBA / PGDM · {count("mba")}</Link>
           <Link href="/admissions/law" className="chip hover:bg-navy-100">Law · {count("law")}</Link>

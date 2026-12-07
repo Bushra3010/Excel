@@ -32,6 +32,10 @@ export type College = {
   logo: string | null;
   featured_on_home: boolean;
   sponsored: boolean;
+  /** The college's own banner photos (paths or URLs); stock photos are used when empty. */
+  banners?: string[] | null;
+  /** Real course / branch / fee rows; sample rows are shown when empty. */
+  programmes?: import("./programmes").Programme[] | null;
   detail_page: {
     meta_title: string;
     meta_description: string;

@@ -39,13 +39,22 @@ export default function CollegeDirectory({
   const [course, setCourse] = useState(initialCourse);
   const [loc, setLoc] = useState("");
   const [budget, setBudget] = useState("");
+  const [route, setRoute] = useState("");
 
-  // Pick up ?q= from the home page search
+  // Pick up ?q=, ?course=, ?loc= and ?route= from links on the home page
   useEffect(() => {
-    const initial = new URLSearchParams(window.location.search).get("q");
-    // eslint-disable-next-line react-hooks/set-state-in-effect
+    const p = new URLSearchParams(window.location.search);
+    const initial = p.get("q");
+    const c = p.get("course");
+    const l = p.get("loc");
+    const r = p.get("route");
+    /* eslint-disable react-hooks/set-state-in-effect */
     if (initial) setQ(initial);
-  }, []);
+    if (c && !hideCourse && courses.some((x) => x.v === c)) setCourse(c);
+    if (l) setLoc(l);
+    if (r) setRoute(r);
+    /* eslint-enable react-hooks/set-state-in-effect */
+  }, [hideCourse]);
 
   const locations = useMemo(
     () => Array.from(new Set(colleges.map((c) => c.region_label || c.city_label))).sort(),
@@ -58,6 +67,7 @@ export default function CollegeDirectory({
     return colleges.filter((c) => {
       if (course && c.stream_key !== course) return false;
       if (loc && (c.region_label || c.city_label) !== loc) return false;
+      if (route && !c.admission_routes.includes(route)) return false;
       if (budget) {
         const fee = c.annual_tuition_range_inr?.min;
         if (fee == null || fee < b.min || fee >= b.max) return false;
@@ -68,7 +78,7 @@ export default function CollegeDirectory({
       }
       return true;
     });
-  }, [colleges, q, course, loc, budget]);
+  }, [colleges, q, course, loc, budget, route]);
 
   return (
     <div>
@@ -102,6 +112,11 @@ export default function CollegeDirectory({
 
       <p className="mt-5 text-sm text-muted">
         Showing <strong className="text-navy-900">{list.length}</strong> college profiles
+        {route && (
+          <button type="button" onClick={() => setRoute("")} className="chip ml-2 hover:border-navy-300" aria-label={`Remove entrance filter ${route}`}>
+            Entrance: {route} ✕
+          </button>
+        )}
       </p>
 
       {list.length ? (

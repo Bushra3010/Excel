@@ -12,7 +12,7 @@ export default function HeroSearch() {
         e.preventDefault();
         router.push(q.trim() ? `/colleges?q=${encodeURIComponent(q.trim())}` : "/colleges");
       }}
-      className="mt-7 flex max-w-2xl items-center gap-2 rounded-2xl border border-line bg-white p-2 shadow-lg shadow-navy-900/5"
+      className="flex max-w-xl items-center gap-2 rounded-2xl border border-line bg-white p-2 shadow-lg shadow-navy-900/5"
       role="search"
     >
       <svg viewBox="0 0 24 24" className="ml-2 h-5 w-5 shrink-0 text-slate-400" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden>
